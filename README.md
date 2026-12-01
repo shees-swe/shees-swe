@@ -1,30 +1,68 @@
-<!-- Muhammad Shees — GitHub profile. Design: five animated SVG panels in assets/. -->
 <p align="center">
-  <img src="./assets/hero.svg?v=1" width="100%" alt="Hi, I'm Muhammad Shees — Full-Stack Developer from Karachi, building web applications end to end." />
+  <img src="profile/cards/header.svg" width="100%" alt="Muhammad Shees — GitHub profile header" />
 </p>
 
-<img src="./assets/about-life.svg?v=1" width="100%" alt="End-to-end development, security in the build, and an AI-augmented workflow. Beyond work: PC gaming, testing AI tooling, and a software engineering degree in progress." />
-
-<img src="./assets/stack.svg?v=1" width="100%" alt="My stack: JavaScript, TypeScript, Python, React, Node.js, Flutter, Express, MongoDB and MySQL." />
-
-### Things I've built
-
-| Project | What it does | Focus |
-| :--- | :--- | :--- |
-| [**EduPredict**](https://github.com/shees-swe/edupredict) | Student dropout-risk & academic analytics platform, live with a 5,000-student cohort | ML + Full-Stack |
-| [**EventSphere**](https://github.com/shees-swe/eventsphere) | Expo & trade-show management: atomic booth claiming, floor plans, ticketing, sessions | Full-Stack Systems |
-| [**Portfolio**](https://github.com/shees-swe/shees-swe.github.io) | Single-file cinematic portfolio with a liquid-distortion hero | Creative Frontend |
-
-<img src="./assets/id-dashboard.svg?v=1" width="100%" alt="Muhammad's builder ID and public dashboard. 4 public repositories, 16 received repo stars, 2 apps in production. Snapshot: November 3, 2026." />
-
-<img src="./assets/connect.svg?v=2" width="100%" alt="Let's build what's next. Connect on LinkedIn, see the code on GitHub, follow @shees.swe on Instagram, or email shees.swe@gmail.com." />
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-shees-dev">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/shees-swe">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://shees-swe.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/shees.swe">Instagram — @shees.swe</a> &nbsp;·&nbsp;
-  <a href="mailto:shees.swe@gmail.com">Email</a>
+  <img src="https://komarev.com/ghpvc/?username=shees-swe&color=FF8A3D&style=flat-square" alt="Profile views" />
 </p>
 
-<p align="center"><sub>Built end to end. Owned end to end.</sub></p>
+<p align="center">
+  <img src="profile/cards/about.svg" width="100%" alt="About Muhammad Shees" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/stack.svg" width="100%" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="profile/cards/languages.svg" width="49%" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/streak.svg" width="100%" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/tetris.svg" width="100%" alt="Contribution Tetris" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/activity.svg" width="100%" alt="Contribution activity, last 60 days" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/trophies.svg" width="100%" alt="Trophy cabinet" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements" />
+</p>
+
+<p align="center">
+  <img src="profile/cards/cp.svg" width="100%" alt="Competitive programming" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/shees-swe/edupredict"><img src="profile/cards/project-edupredict.svg" width="49%" alt="EduPredict" /></a>
+  <a href="https://github.com/shees-swe/eventsphere"><img src="profile/cards/project-eventsphere.svg" width="49%" alt="EventSphere" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shees-swe/sustainable-living-app"><img src="profile/cards/project-sustainable-living-app.svg" width="49%" alt="Sustainable Living Guide App" /></a>
+  <a href="https://shees-swe.github.io"><img src="profile/cards/project-shees-swe.github.io.svg" width="49%" alt="Portfolio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shees-swe"><img src="profile/cards/btn-github.svg" width="13.4%" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-shees-dev"><img src="profile/cards/btn-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="https://shees-swe.github.io"><img src="profile/cards/btn-portfolio.svg" width="13.4%" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/shees.swe"><img src="profile/cards/btn-instagram.svg" width="13.4%" alt="Instagram" /></a>
+  <a href="mailto:shees.swe@gmail.com"><img src="profile/cards/btn-email.svg" width="13.4%" alt="Email" /></a>
+  <a href="https://edupredict-blue.vercel.app"><img src="profile/cards/btn-edupredict.svg" width="13.4%" alt="EduPredict live" /></a>
+  <a href="https://eventsphere-frontend-eight.vercel.app"><img src="profile/cards/btn-eventsphere.svg" width="13.4%" alt="EventSphere live" /></a>
+</p>
+
+<p align="center">
+  <img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>
